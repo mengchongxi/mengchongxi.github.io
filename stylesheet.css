@@ -94,9 +94,9 @@ nav a:hover { color: var(--accent); text-decoration: underline; }
 .about {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(13rem, 17rem);
-  align-items: center;
+  align-items: start;
   gap: clamp(2rem, 6vw, 6rem);
-  padding-block: clamp(2.5rem, 6vw, 4.8rem) clamp(2rem, 4vw, 3.25rem);
+  padding-block-end: clamp(2rem, 4vw, 3.25rem);
 }
 
 h1, h2, h3, p { margin: 0; }
@@ -295,8 +295,8 @@ h3 a:hover { text-decoration: underline; }
 @media (max-width: 700px) {
   .wrap { width: calc(100% - 2rem); }
   .header-inner { gap: .55rem 1rem; padding-block: .65rem; }
-  .about { grid-template-columns: minmax(0, 1fr) minmax(7rem, 25%); gap: 1rem; align-items: start; }
-  .portrait { margin-top: .3rem; border-radius: .7rem; box-shadow: .3rem .35rem 0 var(--tint); }
+  .about { grid-template-columns: minmax(0, 1fr) minmax(7rem, 25%); gap: 1rem; }
+  .portrait { border-radius: .7rem; box-shadow: .3rem .35rem 0 var(--tint); }
   .publication { gap: .8rem; }
   .background-grid { grid-template-columns: 1fr; }
 }
