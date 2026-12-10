@@ -12,4 +12,4 @@ Edit the biography, publications, and experience in `index.html`. Each publicati
 
 - Layout adapted from [w-r-s/academic-homepage-template](https://github.com/w-r-s/academic-homepage-template).
 - Profile photo from Chongxi Meng’s author biography in [CuBot-STT](https://arxiv.org/abs/2610.39279).
-- Research thumbnails are excerpts from the figures in [Co-Retargeting](https://arxiv.org/abs/2612.08684), [CuBot-STT](https://arxiv.org/abs/2610.39279), and [Morphogenetic Assembly](https://arxiv.org/abs/2602.10561).
+- Publication covers reproduce the workflow figures from [Co-Retargeting](https://arxiv.org/pdf/2612.08684#page=1) (Fig. 1), [CuBot-STT](https://arxiv.org/pdf/2610.39279#page=4) (Fig. 3), [Morphogenetic Assembly](https://arxiv.org/pdf/2602.10561#page=7) (Fig. 8), [Mobile Cooperation Robot Handover](https://pmc.ncbi.nlm.nih.gov/articles/PMC11319614/) (Fig. 1), and [Interactive Robot-to-Human Handover](https://freeformrobotics.org/wp-content/uploads/2022/10/IROS22_2234_FI.pdf#page=2) (Fig. 2).

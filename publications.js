@@ -2,7 +2,6 @@ const filters = document.querySelector(".tag-filter");
 const buttons = [...filters.querySelectorAll("button")];
 const publications = [...document.querySelectorAll(".publication")];
 const status = document.querySelector("#filter-status");
-const note = document.querySelector(".publication-note");
 
 function showTopic(topic) {
   buttons.forEach((button) => {
@@ -14,7 +13,6 @@ function showTopic(topic) {
     return !publication.hidden;
   });
 
-  note.hidden = !visible.some((publication) => publication.querySelector("sup"));
   const unit = visible.length === 1 ? "publication" : "publications";
   status.textContent = `${visible.length} ${unit} shown.`;
 }
@@ -30,5 +28,21 @@ document.querySelectorAll("[data-show-topic]").forEach((link) => {
     }
   });
 });
+
+const figurePreview = document.querySelector(".figure-preview");
+const fullFigure = figurePreview.querySelector("img");
+
+document.querySelectorAll(".paper-cover").forEach((cover) => {
+  cover.addEventListener("click", (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+
+    event.preventDefault();
+    fullFigure.src = cover.href;
+    fullFigure.alt = cover.querySelector("img").alt;
+    figurePreview.showModal();
+  });
+});
+
+figurePreview.querySelector("button").addEventListener("click", () => figurePreview.close());
 
 filters.hidden = false;

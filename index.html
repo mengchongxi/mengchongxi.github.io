@@ -57,14 +57,15 @@
           <button class="tag-btn" type="button" data-filter="all" aria-pressed="true">All</button>
           <button class="tag-btn" type="button" data-filter="modular" aria-pressed="false">Modular robotics</button>
           <button class="tag-btn" type="button" data-filter="hri" aria-pressed="false">Human–robot interaction</button>
-          <button class="tag-btn" type="button" data-filter="perception" aria-pressed="false">Perception</button>
         </div>
       </div>
       <p id="filter-status" class="sr-only" role="status"></p>
 
       <div class="publication-list">
         <article id="co-retargeting" class="publication" data-topic="modular">
-          <img class="paper-image" src="assets/co-retargeting.webp" alt="Physical modular robot assembled from green lattice modules" width="560" height="343">
+          <a class="paper-cover" href="assets/co-retargeting-pipeline.webp" aria-label="View the Co-Retargeting pipeline at full size">
+            <img src="assets/co-retargeting-pipeline.webp" alt="Co-retargeting pipeline from reference demonstrations through body and motion design, assembly, and verification" width="1361" height="1102">
+          </a>
           <div class="paper-body">
             <p class="paper-venue">arXiv preprint <span>· 2026</span></p>
             <h3><a href="https://arxiv.org/abs/2612.08684">Co-Retargeting Body and Motion for Modular Robots from Cross-Morphology Demonstrations</a></h3>
@@ -78,7 +79,9 @@
         </article>
 
         <article id="cubot-stt" class="publication" data-topic="modular">
-          <img class="paper-image" src="assets/cubot-stt.webp" alt="CuBot-STT transport robot on a lattice of cubic modules" width="560" height="343" loading="lazy">
+          <a class="paper-cover" href="assets/cubot-stt-pipeline.webp" aria-label="View the CuBot-STT pipeline at full size">
+            <img src="assets/cubot-stt-pipeline.webp" alt="CuBot-STT workflow showing alternating-support locomotion, cubic module handling, and the tightening sequence" width="1361" height="836" loading="lazy">
+          </a>
           <div class="paper-body">
             <p class="paper-venue">arXiv preprint <span>· 2026</span></p>
             <h3><a href="https://arxiv.org/abs/2610.39279">CuBot-STT: Simultaneously Transport and Tighten for Lattice-type Modular Reconfiguration Robot</a></h3>
@@ -92,7 +95,9 @@
         </article>
 
         <article id="morphogenetic-assembly" class="publication" data-topic="modular">
-          <img class="paper-image" src="assets/morphogenetic.webp" alt="Rendered quadruped built from structural and motorized modules, with a manipulator on its body" width="560" height="343" loading="lazy">
+          <a class="paper-cover" href="assets/morphogenetic-pipeline.webp" aria-label="View the Morphogenetic Assembly pipeline at full size">
+            <img src="assets/morphogenetic-pipeline.webp" alt="Closed-loop assembly and disassembly workflow for four modular robot configurations" width="1361" height="1016" loading="lazy">
+          </a>
           <div class="paper-body">
             <p class="paper-venue">IEEE ICRA <span>· 2026</span></p>
             <h3><a href="https://doi.org/10.1109/ICRA57385.2026.11697421">Morphogenetic Assembly and Adaptive Control for Heterogeneous Modular Robots</a></h3>
@@ -105,20 +110,10 @@
           </div>
         </article>
 
-        <article id="snail-swarms" class="publication publication-text" data-topic="modular">
-          <div class="paper-body">
-            <p class="paper-venue">Nature Communications <span>· 2024</span></p>
-            <h3><a href="https://doi.org/10.1038/s41467-024-47788-2">Snail-inspired robotic swarms: a hybrid connector drives collective adaptation in unstructured outdoor environments</a></h3>
-            <p class="authors">Da Zhao, Haobo Luo, Yuxiao Tu, <strong>Chongxi Meng</strong>, Tin Lun Lam</p>
-            <p class="paper-summary">Snail-inspired robots use a hybrid connector to join and move together across unstructured outdoor terrain.</p>
-            <div class="paper-links">
-              <a href="https://doi.org/10.1038/s41467-024-47788-2">Paper</a>
-              <a href="https://www.youtube.com/watch?v=aNw92VlH3rA">Video</a>
-            </div>
-          </div>
-        </article>
-
-        <article id="mobile-handover" class="publication publication-text" data-topic="hri">
+        <article id="mobile-handover" class="publication" data-topic="hri">
+          <a class="paper-cover" href="assets/mobile-handover-pipeline.webp" aria-label="View the CBS mobile handover pipeline at full size">
+            <img src="assets/mobile-handover-pipeline.webp" alt="Mobile handover pipeline from perception and grasp planning through navigation, hand tracking, and delivery" width="1303" height="1361" loading="lazy">
+          </a>
           <div class="paper-body">
             <p class="paper-venue">Cyborg and Bionic Systems <span>· 2024</span></p>
             <h3><a href="https://doi.org/10.34133/cbsystems.0120">Fast and Comfortable Robot-to-Human Handover for Mobile Cooperation Robot System</a></h3>
@@ -128,7 +123,10 @@
           </div>
         </article>
 
-        <article id="interactive-handover" class="publication publication-text" data-topic="hri">
+        <article id="interactive-handover" class="publication" data-topic="hri">
+          <a class="paper-cover" href="assets/interactive-handover-pipeline.webp" aria-label="View the IROS interactive handover pipeline at full size">
+            <img src="assets/interactive-handover-pipeline.webp" alt="Interactive handover pipeline connecting the grasp model, hand tracking, and object delivery" width="1361" height="737" loading="lazy">
+          </a>
           <div class="paper-body">
             <p class="paper-venue">IEEE/RSJ IROS <span>· 2022</span></p>
             <h3><a href="https://doi.org/10.1109/IROS47612.2022.9981484">Fast and Comfortable Interactive Robot-to-Human Object Handover</a></h3>
@@ -140,15 +138,6 @@
           </div>
         </article>
 
-        <article id="eg360" class="publication publication-text" data-topic="perception">
-          <div class="paper-body">
-            <p class="paper-venue">arXiv preprint <span>· 2026</span></p>
-            <h3><a href="https://arxiv.org/abs/2611.16793">EG360: Efficient and Generalizable 360° Depth Estimation via Adaptive Panorama-Perspective Distillation and Spherical Cross-Level Feature Fusion</a></h3>
-            <p class="authors">Laiyan Ding, <strong>Chongxi Meng</strong>, Rui Huang</p>
-            <p class="paper-summary">A lightweight panoramic depth estimator designed for real-time inference on embedded hardware.</p>
-            <div class="paper-links"><a href="https://arxiv.org/abs/2611.16793">arXiv</a></div>
-          </div>
-        </article>
       </div>
       <p class="publication-note">† Equal contribution.</p>
     </section>
@@ -188,12 +177,9 @@
       </section>
     </div>
   </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <span>Chongxi Meng</span>
-      <a href="https://github.com/w-r-s/academic-homepage-template">Template by w-r-s</a>
-    </div>
-  </footer>
+  <dialog class="figure-preview" aria-label="Publication workflow">
+    <button type="button" class="tag-btn" autofocus>Close</button>
+    <img alt="">
+  </dialog>
 </body>
 </html>
