@@ -208,8 +208,7 @@ h2 {
 
 .publication {
   display: grid;
-  grid-template-columns: minmax(11rem, 18rem) minmax(0, 1fr);
-  align-items: center;
+  grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
   gap: 1.2rem;
   padding: 1.05rem;
   border: 1px solid var(--line);
@@ -221,8 +220,10 @@ h2 {
 .publication:target { border-color: #bc8742; }
 
 .paper-cover {
-  display: block;
-  padding: .3rem;
+  display: flex;
+  align-items: center;
+  min-height: clamp(10rem, 24vw, 17rem);
+  padding: .35rem;
   border: 1px solid var(--line);
   border-radius: .48rem;
   cursor: zoom-in;
@@ -233,9 +234,9 @@ h2 {
 .paper-cover img {
   width: 100%;
   height: auto;
-  aspect-ratio: 8 / 5;
-  object-fit: contain;
 }
+
+.paper-body { display: flex; flex-direction: column; }
 
 .figure-preview {
   max-width: min(94vw, 78rem);
@@ -264,7 +265,7 @@ h3 a:hover { text-decoration: underline; }
 .paper-venue span { color: var(--muted); font-weight: 600; }
 .authors { margin-top: .31rem; color: var(--muted); font-size: .91rem; }
 .paper-summary { margin-top: .35rem; color: #48463f; font-size: .94rem; }
-.paper-links { margin-top: .65rem; }
+.paper-links { margin-top: auto; padding-top: .65rem; }
 
 .paper-links a {
   min-height: 2rem;
@@ -315,8 +316,12 @@ h3 a:hover { text-decoration: underline; }
   nav { gap: .25rem .85rem; }
   .about { grid-template-columns: minmax(0, 1fr) minmax(7rem, 25%); gap: 1rem; align-items: start; }
   .portrait { margin-top: .3rem; border-radius: .7rem; box-shadow: .3rem .35rem 0 var(--tint); }
-  .publication { grid-template-columns: minmax(7.5rem, 32%) minmax(0, 1fr); align-items: start; gap: .8rem; }
+  .publication { gap: .8rem; }
   .background-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 560px) {
+  .publication { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 470px) {
@@ -325,5 +330,4 @@ h3 a:hover { text-decoration: underline; }
   .portrait { grid-row: 1; width: 7.5rem; }
   h1 { letter-spacing: -.05em; }
   .latest { grid-template-columns: 1fr; }
-  .publication { grid-template-columns: minmax(0, 1fr); }
 }
