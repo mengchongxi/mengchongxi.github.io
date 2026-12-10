@@ -8,8 +8,6 @@ Run `python -m http.server 8080 --bind 127.0.0.1` from this directory and open [
 
 Edit the biography, publications, and experience in `index.html`. Each publication’s `data-topic` matches a filter button in the same file. `stylesheet.css` holds the page styles.
 
-Publication cards use a one-sentence summary and can show a longer abstract on wide layouts when the cover has room for it.
-
 ## Credits
 
 - Layout adapted from [w-r-s/academic-homepage-template](https://github.com/w-r-s/academic-homepage-template).
