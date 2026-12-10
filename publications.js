@@ -21,14 +21,6 @@ buttons.forEach((button) => {
   button.addEventListener("click", () => showTopic(button.dataset.filter));
 });
 
-document.querySelectorAll("[data-show-topic]").forEach((link) => {
-  link.addEventListener("click", () => {
-    if (document.querySelector(link.hash).hidden) {
-      showTopic(link.dataset.showTopic);
-    }
-  });
-});
-
 const figurePreview = document.querySelector(".figure-preview");
 const fullFigure = figurePreview.querySelector("img");
 

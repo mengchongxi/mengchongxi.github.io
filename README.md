@@ -6,7 +6,7 @@ The site is published at [mengchongxi.github.io](https://mengchongxi.github.io/)
 
 Run `python -m http.server 8080 --bind 127.0.0.1` from this directory and open [localhost:8080](http://localhost:8080/).
 
-Edit the biography, publications, and experience in `index.html`. Each publication’s `data-topic` matches a filter button in the same file. `stylesheet.css` holds the page styles.
+Edit the biography, education, and experience in `index.html`. Edit the publication list in `publications.html`. Each card’s `data-topic` matches a filter button on that page. `stylesheet.css` holds the shared page styles.
 
 ## Credits
 

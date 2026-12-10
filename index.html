@@ -13,8 +13,20 @@
   <meta property="og:image:alt" content="Portrait of Chongxi Meng">
   <link rel="canonical" href="https://mengchongxi.github.io/">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="stylesheet.css?v=publication-cards">
-  <script src="publications.js" defer></script>
+  <link rel="stylesheet" href="stylesheet.css?v=site-pages">
+  <script>
+    const publicationAnchors = [
+      "#publications",
+      "#co-retargeting",
+      "#cubot-stt",
+      "#morphogenetic-assembly",
+      "#mobile-handover",
+      "#interactive-handover",
+    ];
+    if (publicationAnchors.includes(location.hash)) {
+      location.replace("publications.html" + location.hash);
+    }
+  </script>
   <title>Chongxi Meng | Robotics Research</title>
 </head>
 <body>
@@ -23,9 +35,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="#about"><span class="brand-mark" aria-hidden="true">CM</span> Chongxi Meng</a>
       <nav aria-label="Main navigation">
-        <a href="#publications">Publications</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
+        <a href="publications.html">Publications</a>
       </nav>
     </div>
   </header>
@@ -43,95 +53,6 @@
         </div>
       </div>
       <img class="portrait" src="assets/portrait.webp" alt="Portrait of Chongxi Meng" width="155" height="216" fetchpriority="high">
-    </section>
-
-    <aside class="latest" aria-label="Latest research update">
-      <time datetime="2026-12-05">Dec 2026</time>
-      <p>New preprint on <a href="#co-retargeting" data-show-topic="modular">joint body and motion design for modular robots</a>.</p>
-    </aside>
-
-    <section id="publications" class="page-section" aria-labelledby="publications-heading">
-      <div class="section-header">
-        <h2 id="publications-heading">Selected Publications</h2>
-        <div class="tag-filter" role="group" aria-label="Filter publications by topic" hidden>
-          <button class="tag-btn" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="tag-btn" type="button" data-filter="modular" aria-pressed="false">Modular robotics</button>
-          <button class="tag-btn" type="button" data-filter="hri" aria-pressed="false">Human–robot interaction</button>
-        </div>
-      </div>
-      <p id="filter-status" class="sr-only" role="status"></p>
-
-      <div class="publication-list">
-        <article id="co-retargeting" class="publication" data-topic="modular">
-          <a class="paper-cover" href="assets/co-retargeting-full-figure.webp" aria-label="View the complete Co-Retargeting overview figure at full size">
-            <img src="assets/co-retargeting-full-figure.webp" alt="Co-retargeting workflow with reference demonstrations, morphology templates, body and motion examples, and real modular robot assemblies" width="1441" height="1164">
-          </a>
-          <div class="paper-body">
-            <p class="paper-venue">arXiv preprint <span>· 2026</span></p>
-            <h3><a href="https://arxiv.org/abs/2612.08684">Co-Retargeting Body and Motion for Modular Robots from Cross-Morphology Demonstrations</a></h3>
-            <p class="authors"><strong>Chongxi Meng</strong>, Da Zhao, Liang Shan, Yifei Zhao, Minghao Zeng, Qingkai Yang, Tin Lun Lam, Zhipeng Wang, Bin He</p>
-            <div class="paper-links">
-              <a href="https://arxiv.org/abs/2612.08684">arXiv</a>
-            </div>
-          </div>
-        </article>
-
-        <article id="cubot-stt" class="publication" data-topic="modular">
-          <a class="paper-cover" href="assets/cubot-stt-design-results.webp" aria-label="View the CuBot-STT design and experiments at full size">
-            <img src="assets/cubot-stt-design-results.webp" alt="CuBot-STT module and transport robot design above two physical assembly and reconfiguration sequences" width="1776" height="2082" loading="lazy">
-          </a>
-          <div class="paper-body">
-            <p class="paper-venue">arXiv preprint <span>· 2026</span></p>
-            <h3><a href="https://arxiv.org/abs/2610.39279">CuBot-STT: Simultaneously Transport and Tighten for Lattice-type Modular Reconfiguration Robot</a></h3>
-            <p class="authors"><strong>Chongxi Meng</strong><sup>†</sup>, Da Zhao<sup>†</sup>, Yanmin Zhou, Runjie Shen, Zhipeng Wang, Bin He</p>
-            <div class="paper-links">
-              <a href="https://arxiv.org/abs/2610.39279">arXiv</a>
-            </div>
-          </div>
-        </article>
-
-        <article id="morphogenetic-assembly" class="publication" data-topic="modular">
-          <a class="paper-cover" href="assets/morphogenetic-assembly-workflow.webp" aria-label="View the Morphogenetic Assembly and motion figures at full size">
-            <img src="assets/morphogenetic-assembly-workflow.webp" alt="Robot combination and separation diagram above assembly and motion results for four modular robot configurations" width="1520" height="2212" loading="lazy">
-          </a>
-          <div class="paper-body">
-            <p class="paper-venue">IEEE ICRA <span>· 2026 ·</span> Oral</p>
-            <h3><a href="https://doi.org/10.1109/ICRA57385.2026.11697421">Morphogenetic Assembly and Adaptive Control for Heterogeneous Modular Robots</a></h3>
-            <p class="authors"><strong>Chongxi Meng</strong>, Da Zhao, Yifei Zhao, Minghao Zeng, Yanmin Zhou, Zhipeng Wang, Bin He</p>
-            <div class="paper-links">
-              <a href="https://arxiv.org/abs/2602.10561">arXiv</a>
-            </div>
-          </div>
-        </article>
-
-        <article id="mobile-handover" class="publication" data-topic="hri">
-          <a class="paper-cover" href="assets/mobile-handover-system-overview.webp" aria-label="View the CBS handover, mapping, and exploration figures at full size">
-            <img src="assets/mobile-handover-system-overview.webp" alt="Mobile handover workflow on the left, with localization and mapping above the exploration route on the right" width="1520" height="964" loading="lazy">
-          </a>
-          <div class="paper-body">
-            <p class="paper-venue">Cyborg and Bionic Systems <span>· 2024</span></p>
-            <h3><a href="https://doi.org/10.34133/cbsystems.0120">Fast and Comfortable Robot-to-Human Handover for Mobile Cooperation Robot System</a></h3>
-            <p class="authors"><strong>Chongxi Meng</strong><sup>†</sup>, Tianwei Zhang<sup>†</sup>, Da Zhao, Tin Lun Lam</p>
-            <div class="paper-links"><a href="https://doi.org/10.34133/cbsystems.0120">Paper</a></div>
-          </div>
-        </article>
-
-        <article id="interactive-handover" class="publication" data-topic="hri">
-          <a class="paper-cover" href="assets/interactive-handover-workflow-results.webp" aria-label="View the IROS handover system and experiments at full size">
-            <img src="assets/interactive-handover-workflow-results.webp" alt="Interactive handover workflow and grasp planning above physical handovers of a can, a mug, and scissors" width="1776" height="1518" loading="lazy">
-          </a>
-          <div class="paper-body">
-            <p class="paper-venue">IEEE/RSJ IROS <span>· 2022</span></p>
-            <h3><a href="https://doi.org/10.1109/IROS47612.2022.9981484">Fast and Comfortable Interactive Robot-to-Human Object Handover</a></h3>
-            <p class="authors"><strong>Chongxi Meng</strong>, Tianwei Zhang, Tin Lun Lam</p>
-            <div class="paper-links">
-              <a href="https://doi.org/10.1109/IROS47612.2022.9981484">Paper</a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-      <p class="publication-note">† Equal contribution.</p>
     </section>
 
     <div class="background-grid">
@@ -169,9 +90,5 @@
       </section>
     </div>
   </main>
-  <dialog class="figure-preview" aria-label="Publication workflow">
-    <button type="button" class="tag-btn" autofocus>Close</button>
-    <img alt="">
-  </dialog>
 </body>
 </html>
