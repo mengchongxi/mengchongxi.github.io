@@ -32,13 +32,13 @@ document.querySelectorAll("[data-show-topic]").forEach((link) => {
 const figurePreview = document.querySelector(".figure-preview");
 const fullFigure = figurePreview.querySelector("img");
 
-document.querySelectorAll(".paper-cover, .paper-result").forEach((figure) => {
-  figure.addEventListener("click", (event) => {
+document.querySelectorAll(".paper-cover").forEach((cover) => {
+  cover.addEventListener("click", (event) => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
 
     event.preventDefault();
-    fullFigure.src = figure.href;
-    fullFigure.alt = figure.querySelector("img").alt;
+    fullFigure.src = cover.href;
+    fullFigure.alt = cover.querySelector("img").alt;
     figurePreview.showModal();
   });
 });
