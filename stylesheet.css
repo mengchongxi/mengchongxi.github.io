@@ -57,15 +57,16 @@ img { display: block; max-width: 100%; }
   align-items: center;
   justify-content: space-between;
   gap: 1rem 1.75rem;
-  flex-wrap: wrap;
 }
 
 .header-inner { min-height: 4.35rem; }
+.brand-title { display: flex; min-width: 0; }
 
 .brand {
   display: inline-flex;
   align-items: center;
   gap: .7rem;
+  min-width: 0;
   color: var(--ink);
   font-size: .96rem;
   font-weight: 740;
@@ -75,6 +76,7 @@ img { display: block; max-width: 100%; }
 .brand-mark {
   display: grid;
   width: 2.25rem;
+  flex: none;
   aspect-ratio: 1;
   place-items: center;
   border-radius: .55rem;
@@ -83,6 +85,8 @@ img { display: block; max-width: 100%; }
   font: 700 .87rem/1 var(--display);
 }
 
+.brand-name [lang="zh-Hans"] { white-space: nowrap; }
+nav { flex: none; }
 nav a { color: var(--muted); font-size: .91rem; font-weight: 650; text-decoration: none; }
 nav a[aria-current="page"] { color: var(--accent); }
 nav a:hover { color: var(--accent); text-decoration: underline; }
@@ -97,17 +101,11 @@ nav a:hover { color: var(--accent); text-decoration: underline; }
 
 h1, h2, h3, p { margin: 0; }
 
-h1 {
-  font: 600 clamp(2.4rem, 6.3vw, 4.95rem)/1.03 var(--display);
-  letter-spacing: -.065em;
-}
-
 .intro > p {
   max-width: 56ch;
-  margin-top: .75rem;
   color: var(--muted);
 }
-.intro > h1 + p { margin-top: 1.15rem; }
+.intro > p + p { margin-top: .75rem; }
 strong { color: var(--ink); }
 
 .portrait {
@@ -310,5 +308,4 @@ h3 a:hover { text-decoration: underline; }
 @media (max-width: 470px) {
   .about { grid-template-columns: minmax(0, 1fr); }
   .portrait { grid-row: 1; width: 7.5rem; }
-  .about h1 { letter-spacing: -.05em; }
 }
