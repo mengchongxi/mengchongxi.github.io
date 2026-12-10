@@ -102,13 +102,12 @@ h1 {
   letter-spacing: -.065em;
 }
 
-.affiliation {
-  margin-block: .8rem 1.2rem;
-  color: var(--accent);
-  font-weight: 680;
+.intro > p {
+  max-width: 56ch;
+  margin-top: .75rem;
+  color: var(--muted);
 }
-
-.intro > p:not(.affiliation) { max-width: 56ch; color: var(--muted); }
+.intro > h1 + p { margin-top: 1.15rem; }
 strong { color: var(--ink); }
 
 .portrait {
